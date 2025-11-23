@@ -1,0 +1,4 @@
+discord  ~= 2.3
+SQLAlchemy ~= 2.0
+pymysql ~= 1.1
+pytz ~= 2025.2

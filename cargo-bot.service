@@ -1,0 +1,15 @@
+[Unit]
+Description=ArcheAge Cargo Bot
+After=network.target
+
+[Service]
+User=ubuntu
+WorkingDirectory=<path_to_script>/aa-cargo-bot
+
+ExecStart=<path_to_script>/aa-cargo-bot/venv/bin/python3 bot.py
+Restart=always
+RestartSec=5
+Environment=PYTHONUNBUFFERED=1
+
+[Install]
+WantedBy=multi-user.target
